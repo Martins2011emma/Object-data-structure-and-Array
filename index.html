@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Web Page</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+    <body>
+        <h1>JavaScript Objects, Data Structure and Array.</h1>
+        <script>
+var student = {
+    name: 'Martins',
+    age: '13',
+    grade: '9th',
+    hobby: 'Coding'
+    fav_sport: 'Football',
+};
+var color = ["white", "black", "blue", "red", "green"];
+document.write("Student Name is : " + student.name + "<br>","Student favorite sport is : " + student.fav_sport + "<br>");
+document.write("Before Poping the colors are: " +color.join("^"));
+document.write("My favorite color is: " + color[3] + "<br>");
+color.pop();
+document.write("After Poping the colors are: " + color.join("*") + "<br>");
+        </script>
+    </body>
+</html>
